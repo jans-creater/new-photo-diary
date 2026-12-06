@@ -1,0 +1,32 @@
+h1{
+  color:red;
+  font-size:50px;
+}
+
+p{
+  background-color:aqua;
+  padding:10px;
+  margin:10px;
+}
+
+img{
+  width:400px;
+  padding:20px;
+  background-color: aqua;
+  border:10px solid black;
+}
+
+.card-list{
+  display:flex;
+  flex-wrap: wrap;
+  justify-content:center;
+  gap:50px;
+}
+
+.diary-card{
+  min-width: 500px;
+  background-color: burlywood;
+  padding:20px;
+  border:5px solid black;
+}
+
