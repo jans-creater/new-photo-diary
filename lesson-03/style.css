@@ -1,0 +1,16 @@
+h1 {
+  color:red;
+  font-size: 30px;
+}
+
+p {
+  background-color:aquamarine;
+  padding:10px;
+  margin:10px;
+}
+
+img {
+  padding:20px;
+  background-color:aquamarine;
+  border:10px solid black;
+}
