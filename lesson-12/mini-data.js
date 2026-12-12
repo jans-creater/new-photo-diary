@@ -1,0 +1,1 @@
+export const game = ['王者','吃鸡','三角洲'];
